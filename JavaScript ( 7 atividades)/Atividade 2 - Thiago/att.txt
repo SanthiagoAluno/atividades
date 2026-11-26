@@ -1,0 +1,35 @@
+const quadrado1 = document.querySelector("#quadrado1")
+const quadrado2 = document.querySelector("#quadrado2")
+const botaoVermelho=document.querySelector("#vermelho")
+const botaoVerde=document.querySelector("#verde")
+const botao= document.querySelector("#trocar")
+
+
+botaoVermelho.addEventListener("botao", function() {
+    botaoVermelho.classList.toggle("invertido");
+});
+
+botaoVerde.addEventListener("botao", function() {
+    botaoVerde.classList.toggle("invertido");
+});
+
+
+let invert = false;
+function trocarcores() {
+    if(invert===false){
+        botaoVermelho.style.backgroundColor="White";
+        botaoVerde.style.backgroundColor="white"
+        botaoVermelho.style.color="red"
+        botaoVerde.style.color="green"
+        
+        invert=true;
+    }else{
+        botaoVermelho.style.backgroundColor="red";
+        botaoVermelho.style.color="white"
+        botaoVerde.style.backgroundColor="green";
+        botaoVerde.style.color="white"
+        
+        invert=false;
+    }
+}
+botao.addEventListener("click", trocarcores)
